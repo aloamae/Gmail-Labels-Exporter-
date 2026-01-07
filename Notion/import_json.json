@@ -1,0 +1,24 @@
+{
+  "parent": { "database_id": "DATABASE_ID_PROMPTS" },
+  "properties": {
+    "Name": {
+      "title": [{ "text": { "content": "Rédiger un email professionnel" }}]
+    },
+    "Catégorie": { "select": { "name": "Rédaction" }},
+    "Objectif": {
+      "rich_text": [{ "text": { "content": "Écrire un email clair et professionnel" }}]
+    },
+    "Persona": {
+      "rich_text": [{ "text": { "content": "IA experte en communication professionnelle" }}]
+    },
+    "Prompt": {
+      "rich_text": [{
+        "text": {
+          "content": "Rédige un email à [destinataire] pour [objectif]..."
+        }
+      }]
+    },
+    "Niveau": { "select": { "name": "Débutant" }},
+    "Favori": { "checkbox": false }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "parent": { "type": "page_id", "page_id": "PAGE_ID_PARENT" },
+  "title": [{ "type": "text", "text": { "content": "Prompts IA" }}],
+  "properties": {
+    "Name": { "title": {} },
+    "Catégorie": {
+      "select": {
+        "options": [
+          { "name": "Rédaction" },
+          { "name": "Organisation" },
+          { "name": "IA & Méthode" },
+          { "name": "Apprentissage" },
+          { "name": "Management" },
+          { "name": "Création visuelle" }
+        ]
+      }
+    },
+    "Objectif": { "rich_text": {} },
+    "Persona": { "rich_text": {} },
+    "Prompt": { "rich_text": {} },
+    "Niveau": {
+      "select": {
+        "options": [
+          { "name": "Débutant" },
+          { "name": "Intermédiaire" },
+          { "name": "Avancé" }
+        ]
+      }
+    },
+    "Usage": { "multi_select": {} },
+    "Favori": { "checkbox": {} }
+  }
+}

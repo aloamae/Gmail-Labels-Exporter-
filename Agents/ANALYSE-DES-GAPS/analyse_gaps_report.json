@@ -1,0 +1,465 @@
+{
+  "statistics": {
+    "classified": 16936,
+    "unclassified": 20843,
+    "percentage_unclassified": 55.17086211916673
+  },
+  "top_domains": {
+    "facebookmail.com": 2751,
+    "emails.hellowork.com": 805,
+    "amazon.fr": 746,
+    "courrier.sudouest.fr": 738,
+    "vinted.fr": 686,
+    "actu.e-sante.fr": 510,
+    "skool.com": 466,
+    "medium.com": 465,
+    "todoist.com": 459,
+    "lesbonsnumeros.com": 379,
+    "nl.laselectiondujour.com": 338,
+    "twitch.tv": 327,
+    "news.leboncoin.fr": 321,
+    "notice.aliexpress.com": 245,
+    "sqlservercentral.com": 241,
+    "gmail.com": 237,
+    "google.com": 226,
+    "notif-colissimo-laposte.info": 215,
+    "deals.aliexpress.com": 208,
+    "mail.instagram.com": 197,
+    "email.getthefuturist.com": 195,
+    "mail.spiceworks.com": 194,
+    "mail.aliexpress.com": 170,
+    "academia-mail.com": 166,
+    "fratemateclub.com": 157,
+    "formations-plmarketing.fr": 153,
+    "doctolib.fr": 149,
+    "youngtraderwealth.com": 142,
+    "leboncoin.fr": 142,
+    "basseenligne.com": 142,
+    "r.grouponmail.fr": 124,
+    "smartbrief.com": 121,
+    "grosbiz.com": 119,
+    "spotify.com": 113,
+    "discord.com": 109,
+    "fdj.fr": 104,
+    "email.stackcommerce.com": 99,
+    "b.commentcamarche.net": 99,
+    "automatisation.ai": 95,
+    "eu.temuemail.com": 94,
+    "urfk06y.espmp-nifr.net": 92,
+    "composer-sa-musique.fr": 87,
+    "mail.zapier.com": 80,
+    "apprendre-le-jazz-manouche.com": 79,
+    "utagawavtt.com": 72,
+    "info.speedway.fr": 70,
+    "ticketmaster.fr": 68,
+    "clients.boursobank.info": 65,
+    "musiker-in-deiner-stadt.de": 63,
+    "eff.org": 62
+  },
+  "top_senders": {
+    "Sud Ouest <news@courrier.sudouest.fr>": 732,
+    "Medium Daily Digest <noreply@medium.com>": 454,
+    "Todoist <no-reply@todoist.com>": 446,
+    "\"L'équipe vinted.fr\" <no-reply@vinted.fr>": 436,
+    "\"Amazon.fr\" <confirmation-commande@amazon.fr>": 419,
+    "Hellowork Alert <alerte@emails.hellowork.com>": 416,
+    "HelloWork Alert <alerte@emails.hellowork.com>": 389,
+    "\"LesBonsNumeros.com\" <resultats@lesbonsnumeros.com>": 379,
+    "\"Suggestions d’ami(e)s Facebook\" <friendsuggestion@facebookmail.com>": 338,
+    "Twitch <no-reply@twitch.tv>": 322,
+    "leboncoin <info@news.leboncoin.fr>": 321,
+    "\" LSDJ (La Sélection du Jour)\" <lsdjabos@nl.laselectiondujour.com>": 321,
+    "\"L'équipe Vinted\" <no-reply@vinted.fr>": 239,
+    "AliExpress <transaction@notice.aliexpress.com>": 235,
+    "SQLServerCentral <subscriptions@sqlservercentral.com>": 228,
+    "Facebook <groupupdates@facebookmail.com>": 222,
+    "La Poste-Colissimo <noreply@notif-colissimo-laposte.info>": 215,
+    "Pages Facebook <pageupdates@facebookmail.com>": 208,
+    "The Futurist <email@email.getthefuturist.com>": 195,
+    "Pierre-Eliott <pierreeliott@formations-plmarketing.fr>": 153,
+    "\"Amazon.fr\" <order-update@amazon.fr>": 147,
+    "Elliot Hewitt <admin@youngtraderwealth.com>": 142,
+    "leboncoin <no.reply@leboncoin.fr>": 142,
+    "Pascal - Basse en Ligne <pascal@basseenligne.com>": 142,
+    "Doctolib <no-reply@doctolib.fr>": 124,
+    "Spiceworks <spiceworks@mail.spiceworks.com>": 123,
+    "Spotify <no-reply@spotify.com>": 112,
+    "\"Fraté Maté\" <support@fratemateclub.com>": 111,
+    "\"E-santé Alerte info\" <magazine@actu.e-sante.fr>": 110,
+    "FDJ <pasdereponse@fdj.fr>": 104,
+    "Francois sur Facebook <friendupdates@facebookmail.com>": 102,
+    "\"Le Club IA (Skool)\" <noreply@skool.com>": 100,
+    "\"Droit-Finances.net\" <actudroit@b.commentcamarche.net>": 99,
+    "StackSocial <shop@email.stackcommerce.com>": 98,
+    "Meydeey <contact@automatisation.ai>": 95,
+    "Temu <temu@eu.temuemail.com>": 94,
+    "MusicRadar <musicradar@smartbrief.com>": 93,
+    "\"E-santé Alerte Info\" <magazine@actu.e-sante.fr>": 90,
+    "Alex Koutso <alex@composer-sa-musique.fr>": 87,
+    "Facebook <security@facebookmail.com>": 85,
+    "Maya sur Facebook <friendupdates@facebookmail.com>": 85,
+    "Nicolas sur Facebook <friendupdates@facebookmail.com>": 83,
+    "\"E-Santé Alerte Info\" <magazine@actu.e-sante.fr>": 81,
+    "Nathalie sur Facebook <friendupdates@facebookmail.com>": 79,
+    "\"Le département de la Gironde\" <webmaster_gironde@urfk06y.espmp-nifr.net>": 78,
+    "Antidote sur Facebook <friendupdates@facebookmail.com>": 78,
+    "Discord <noreply@discord.com>": 75,
+    "Zapier Information <info@mail.zapier.com>": 74,
+    "\"Lilian d'UtagawaVTT\" <noreply@utagawavtt.com>": 71,
+    "\"Ticketmaster.fr\" <emailservices@ticketmaster.fr>": 68
+  },
+  "top_keywords": {
+    "votre": 2578,
+    "pour": 1822,
+    "vous": 1306,
+    "2025": 1144,
+    "commande": 1044,
+    "nouvelles": 1030,
+    "frédéric": 934,
+    "offres": 920,
+    "trouvé": 834,
+    "publication": 821,
+    "hellowork": 805,
+    "your": 775,
+    "frederic": 714,
+    "nouvelle": 713,
+    "matinale": 618,
+    "live": 612,
+    "partagé": 584,
+    "2024": 547,
+    "jour": 477,
+    "tâches": 442,
+    "publié": 399,
+    "tirage": 389,
+    "colis": 373,
+    "nouveau": 358,
+    "amazon": 356,
+    "mise": 352,
+    "avec": 351,
+    "black": 339,
+    "dans": 337,
+    "commenté": 333,
+    "avez": 325,
+    "deviendra": 299,
+    "nous": 295,
+    "récemment": 292,
+    "plus": 285,
+    "friday": 285,
+    "livraison": 279,
+    "semaine": 260,
+    "elle": 259,
+    "notification": 250,
+    "vient": 242,
+    "loto": 237,
+    "code": 236,
+    "bordeaux": 230,
+    "publier": 222,
+    "autres": 219,
+    "confirmation": 214,
+    "message": 212,
+    "since": 204,
+    "weekly": 197,
+    "alerte": 197,
+    "aubiez": 193,
+    "compte": 187,
+    "découvrez": 185,
+    "khôl": 181,
+    "jusqu": 172,
+    "garryschool": 168,
+    "avons": 167,
+    "bien": 167,
+    "cette": 167,
+    "propos": 165,
+    "demande": 164,
+    "reçu": 162,
+    "with": 159,
+    "francois": 159,
+    "photo": 156,
+    "article": 154,
+    "offre": 153,
+    "articles": 150,
+    "story": 148,
+    "maintenant": 147,
+    "maya": 146,
+    "comment": 146,
+    "euromillions": 142,
+    "david": 138,
+    "retard": 135,
+    "fred": 133,
+    "nathalie": 129,
+    "notre": 129,
+    "antidote": 129,
+    "tout": 128,
+    "mercredi": 127,
+    "france": 125,
+    "ajouté": 125,
+    "cours": 123,
+    "lundi": 122,
+    "annonce": 122,
+    "prix": 119,
+    "arrive": 119,
+    "voici": 119,
+    "démarre": 117,
+    "août": 117,
+    "ville": 116,
+    "digest": 115,
+    "this": 113,
+    "expédié": 113,
+    "week": 112,
+    "kiliratv": 112,
+    "kilira": 112,
+    "groupes": 109
+  },
+  "examples": [
+    {
+      "from": "Pinterest <recommendations@explore.pinterest.com>",
+      "subject": "Vos Audio",
+      "domain": "explore.pinterest.com"
+    },
+    {
+      "from": "Twitch <no-reply@twitch.tv>",
+      "subject": "Garryschool est live : 🔥OMG UN LIVE RP !! Ratez pas ca !! 🔥",
+      "domain": "twitch.tv"
+    },
+    {
+      "from": "AliExpress <best-wishes-notify.a09@selections.aliexpress.com",
+      "subject": "fred.cartier, découvrez un secret",
+      "domain": "selections.aliexpress.com"
+    },
+    {
+      "from": "Planet Info <newsletter@news.seniorplanet.fr>",
+      "subject": "Présidentielle 2027 : la chute d'Édouard Philippe",
+      "domain": "news.seniorplanet.fr"
+    },
+    {
+      "from": "LinkedIn <messages-noreply@linkedin.com>",
+      "subject": "16 personnes ont consulté votre profil",
+      "domain": "linkedin.com"
+    },
+    {
+      "from": "Chronopost <avisage-ne-pas-repondre@chronopost.fr>",
+      "subject": "Votre colis  est en chemin XS399789837FR",
+      "domain": "chronopost.fr"
+    },
+    {
+      "from": "Blue Ice <noreply@send.blueice.com>",
+      "subject": "NOUVEAU : les crampons Griffin",
+      "domain": "send.blueice.com"
+    },
+    {
+      "from": "Woodbrass <news@nws.woodbrass.com>",
+      "subject": "🪩 Promo sur nos Packs Nouvel An pour des fêtes inoubliables !",
+      "domain": "nws.woodbrass.com"
+    },
+    {
+      "from": "\"Suggestions d’ami(e)s Facebook\" <friendsuggestion@facebookm",
+      "subject": "👤 Leslie Alexer deviendra-t-elle votre amie ?",
+      "domain": "facebookmail.com"
+    },
+    {
+      "from": "Line 6 <info@inspire.line6.com>",
+      "subject": "Helix Stadium 1.2 Firmware Update available now",
+      "domain": "inspire.line6.com"
+    },
+    {
+      "from": "Maxime de Meilleurtaux <info@email.meilleurtaux.com>",
+      "subject": "Frederic, ce que votre mutuelle santé vous coûte vraiment en 2025",
+      "domain": "email.meilleurtaux.com"
+    },
+    {
+      "from": "Pinterest <recommendations@explore.pinterest.com>",
+      "subject": "Votre prochaine étincelle créative est ici",
+      "domain": "explore.pinterest.com"
+    },
+    {
+      "from": "StackSocial <shop@email.stackcommerce.com>",
+      "subject": "The Last PDF Purchase You Ever Have to Make",
+      "domain": "email.stackcommerce.com"
+    },
+    {
+      "from": "\"Aware Builders Club (Skool)\" <noreply@skool.com>",
+      "subject": "1 new notification since 5:59 pm (Dec 17, 2025)",
+      "domain": "skool.com"
+    },
+    {
+      "from": "Fender <email@e.fender.com>",
+      "subject": "Handcrafted Legends For Over 75 Years",
+      "domain": "e.fender.com"
+    },
+    {
+      "from": "\"MYKA Bijoux Personnalisés\" <news@fr.myka.com>",
+      "subject": "📅 Ça devient serré… mais c’est encore possible",
+      "domain": "fr.myka.com"
+    },
+    {
+      "from": "frederic cartier <fcartier@gmail.com>",
+      "subject": "promtp figma a améloire",
+      "domain": "gmail.com"
+    },
+    {
+      "from": "frederic cartier <fcartier@gmail.com>",
+      "subject": "figma",
+      "domain": "gmail.com"
+    },
+    {
+      "from": "\"Droit-Finances.net\" <actudroit@b.commentcamarche.net>",
+      "subject": "Retraites : de nombreuses pensions vont baisser au 1er janvier, Ce bien est atta",
+      "domain": "b.commentcamarche.net"
+    },
+    {
+      "from": "\"LALAL.AI\" <noreply@lalal.ai>",
+      "subject": "Xmas Sale: 50% Off LALAL.AI Annual Plans!",
+      "domain": "lalal.ai"
+    },
+    {
+      "from": "SPEEDWAY <contact@info.speedway.fr>",
+      "subject": "Le Noël de Speedway 🎁 Votre casque sous le sapin !",
+      "domain": "info.speedway.fr"
+    },
+    {
+      "from": "Cdiscount <no-reply@cds.newsletter-cdiscount.com>",
+      "subject": "Sandrine, vos cadeaux sous le sapin, livraison garantie avant Noël*",
+      "domain": "cds.newsletter-cdiscount.com"
+    },
+    {
+      "from": "\"Andertons Music Co.\" <newsletter@e.andertons.co.uk>",
+      "subject": "Guitars, Amps & Pedals You Need This Christmas!",
+      "domain": "e.andertons.co.uk"
+    },
+    {
+      "from": "\"Théâtre Trianon et Molière\" <contact@bordeauxtheatres.com>",
+      "subject": "Que faites vous le 31 décembre ? ✨✨✨",
+      "domain": "bordeauxtheatres.com"
+    },
+    {
+      "from": "Planet Soir <newsletter@news.seniorplanet.fr>",
+      "subject": "Découvrez Lila, la fille de Mélissa Theuriau et Jamel Debbouze",
+      "domain": "news.seniorplanet.fr"
+    },
+    {
+      "from": "Pages Facebook <pageupdates@facebookmail.com>",
+      "subject": "Découvrez One Shot - Again -, une Page que vous pourriez aimer.",
+      "domain": "facebookmail.com"
+    },
+    {
+      "from": "Effy <bonjour@com.effy.fr>",
+      "subject": "Le beau cadeau laissé par votre ex (Premier Ministre)",
+      "domain": "com.effy.fr"
+    },
+    {
+      "from": "ENGIE Gaz Passerelle <gazpasserelle@mail.gazpasserelle.engie",
+      "subject": "🎄 Préparez vos fêtes en ménageant votre budget !",
+      "domain": "mail.gazpasserelle.engie.fr"
+    },
+    {
+      "from": "\"Joel | Agentic Workers\" <hello@miatechpartners.com>",
+      "subject": "OpenAI engineers internal prompt technique",
+      "domain": "miatechpartners.com"
+    },
+    {
+      "from": "Amazon Marketplace <marketplace-messages@amazon.fr>",
+      "subject": "Cartier Frédéric, évaluerez-vous votre transaction sur amazon.fr ?",
+      "domain": "amazon.fr"
+    },
+    {
+      "from": "AltSociety AI <society@altsociety.ai>",
+      "subject": "3 AI prompts to help transform your 2026 goals",
+      "domain": "altsociety.ai"
+    },
+    {
+      "from": "Groupon Promo <noreply@r.grouponmail.fr>",
+      "subject": "FLASH : Vite ! un code promo de 16h à 22h !",
+      "domain": "r.grouponmail.fr"
+    },
+    {
+      "from": "Planet Info <newsletter@news.seniorplanet.fr>",
+      "subject": "Rafales jusqu’à 120 km/h : une violente tempête attendue sur une partie de la Fr",
+      "domain": "news.seniorplanet.fr"
+    },
+    {
+      "from": "\"Parfumdo.com\" <no-reply@parfumdo.com>",
+      "subject": "[Parfumdo.com] Livraison en cours",
+      "domain": "parfumdo.com"
+    },
+    {
+      "from": "Nick <nicholas@updates.getmocha.com>",
+      "subject": "☕ Introducing the new Mocha 🚀",
+      "domain": "updates.getmocha.com"
+    },
+    {
+      "from": "\"institut planet'ongles\" <no-reply@booksy.net>",
+      "subject": "Noël approche, gâtez vos proches!",
+      "domain": "booksy.net"
+    },
+    {
+      "from": "leboncoin <info@news.leboncoin.fr>",
+      "subject": "\"Wahoo kickr Core + cog\" est encore disponible mais pour combien de temps ?",
+      "domain": "news.leboncoin.fr"
+    },
+    {
+      "from": "\"Amazon.fr\" <order-update@amazon.fr>",
+      "subject": "Livraison : 1 article | Numéro de commande 404-7742024-8574759",
+      "domain": "amazon.fr"
+    },
+    {
+      "from": "Urssaf <urssaf@info.urssaf.fr>",
+      "subject": "À vos côtés - Décembre 2025",
+      "domain": "info.urssaf.fr"
+    },
+    {
+      "from": "\"Lotería Del Rey\" <hello@mx.loteriadelrey.com>",
+      "subject": "Frederic, US$1.25 BILLION is definitely a jackpot you don’t want to miss…",
+      "domain": "mx.loteriadelrey.com"
+    },
+    {
+      "from": "Google Gemini <google-gemini-noreply@google.com>",
+      "subject": "Bonjour domo, bienvenue sur Gemini",
+      "domain": "google.com"
+    },
+    {
+      "from": "\"LE LABO IA (GRATUIT) (Skool)\" <noreply@skool.com>",
+      "subject": "1 new notification since 3:08 pm (Dec 17, 2025)",
+      "domain": "skool.com"
+    },
+    {
+      "from": "Pinterest <recommendations@explore.pinterest.com>",
+      "subject": "Артур Морган, Accessoires De Jeu et plus d’idées à explorer",
+      "domain": "explore.pinterest.com"
+    },
+    {
+      "from": "Genially Team <noreply@genially.com>",
+      "subject": "Nous changeons votre manière d’utiliser l’IA",
+      "domain": "genially.com"
+    },
+    {
+      "from": "Dribbble <no-reply@n.dribbble.com>",
+      "subject": "🍩 Doodles, donuts & data to close out 2025",
+      "domain": "n.dribbble.com"
+    },
+    {
+      "from": "TeamViewer <newsletter@mails.teamviewer.com>",
+      "subject": "50% off TeamViewer Remote Access — extended just for you",
+      "domain": "mails.teamviewer.com"
+    },
+    {
+      "from": "TeamViewer <newsletter@mails.teamviewer.com>",
+      "subject": "50% off TeamViewer Remote Access — extended just for you",
+      "domain": "mails.teamviewer.com"
+    },
+    {
+      "from": "Spiceworks Digest <spiceworks@mail.spiceworks.com>",
+      "subject": "Check out the latest discussions of your favorite IT Vendors",
+      "domain": "mail.spiceworks.com"
+    },
+    {
+      "from": "\"Solo Build It! Team\" <marketing@sitesell.com>",
+      "subject": "\"I have absolutely NO idea where to start\" 🤷",
+      "domain": "sitesell.com"
+    },
+    {
+      "from": "Dropbox <no-reply@em-s.dropbox.com>",
+      "subject": "Message pour khol : votre Dropbox vous suit partout",
+      "domain": "em-s.dropbox.com"
+    }
+  ]
+}

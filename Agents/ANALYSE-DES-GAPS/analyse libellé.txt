@@ -1,0 +1,41 @@
+======================================================================
+📊 RÉSUMÉ DE LA CLASSIFICATION
+======================================================================
+✅ Emails classifiés : 16293
+⏭️  Emails ignorés    : 21473
+❌ Erreurs           : 0
+📊 Total traité      : 37766
+======================================================================
+
+📊 TOP 30 LABELS UTILISÉS:
+======================================================================
+   FAMILLE/FAMILLE_ELARGIE/Cartier: 12266 emails
+   FAMILLE/AMIS/Fred: 6744 emails
+   FAMILLE/ENFANTS/Axel: 1111 emails
+   FAMILLE/AMIS/Sandrine: 714 emails
+   MUSIQUE/GROUPES/FiveFallsMusic: 601 emails
+   VEHICULES/MOTOS: 542 emails
+   FAMILLE/ENFANTS/Maeva: 484 emails
+   FINANCES/BANQUES/Paypal: 474 emails
+   FAMILLE/FAMILLE_ELARGIE/Evenements/Noel: 331 emails
+   PRO/FUTURING_LAB: 304 emails
+   FINANCES/RETRAITE: 236 emails
+   AI_OUTID/PROJETS/TAAFT: 227 emails
+   MUSIQUE/INSTRUMENTS/Basse: 223 emails
+   FINANCES/UTILITIES/Telecom/Mobile/Bouygues: 217 emails
+   AI_OUTID/PROJETS/Figma: 155 emails
+   PRO/RECHERCHE_EMPLOI/CV: 142 emails
+   AI_OUTID/N8N: 123 emails
+   FAMILLE/ENFANTS/Loann: 107 emails
+   FAMILLE/FAMILLE_ELARGIE/Evenements/Anniversaires: 104 emails
+   FAMILLE/PARENTS/Papa: 104 emails
+   MAISON/ENTRETIEN/Bricolage: 93 emails
+   VEHICULES/MOTOS/Enduro: 92 emails
+   FINANCES/UTILITIES/Energie/Gaz_Enedis: 82 emails
+   PRO/FREELANCE/Autoentrepreneur: 82 emails
+   MUSIQUE/INSTRUMENTS/Guitare: 80 emails
+   PRO/ENTREPRISES/Cheops: 79 emails
+   LOISIRS/SPORTS/Hiver: 77 emails
+   FINANCES/BANQUES/LCL: 72 emails
+   PRO/FUTURING_LAB/Prototypage: 72 emails
+   VEHICULES/AUTO/Dacia_Duster: 68 emailss
