@@ -70,6 +70,9 @@ npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
 
+# Sous-projets non essentiels
+mcp-hub/
+
 # Environment variables
 .env
 .env.local
