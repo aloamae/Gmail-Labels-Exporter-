@@ -9,6 +9,7 @@ Ce script supprime tous les libellés personnalisés qui ne contiennent aucun me
 
 import os
 import pickle
+import sys
 import time
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
@@ -77,17 +78,34 @@ def get_gmail_service():
     return build('gmail', 'v1', credentials=creds)
 
 def get_all_labels(service):
-    """Récupère tous les libellés avec leurs statistiques"""
+    """Récupère tous les libellés avec leurs statistiques.
+
+    Remarque: `labels.list` ne fournit pas toujours les compteurs `messagesTotal` / `messagesUnread`.
+    Pour éviter de considérer à tort des libellés non vides comme vides, on récupère les détails
+    pour chaque libellé utilisateur via `labels.get` lorsque c'est possible.
+    """
     try:
         results = service.users().labels().list(userId='me').execute()
         labels = results.get('labels', [])
         
         # Filtrer seulement les libellés personnalisés (pas système)
-        user_labels = [l for l in labels if l['type'] == 'user']
+        user_labels = [l for l in labels if l.get('type') == 'user']
         
-        print_success(f"Récupéré {len(user_labels)} libellés personnalisés")
-        return user_labels
-    
+        enriched_labels = []
+        for l in user_labels:
+            try:
+                # Récupérer les détails afin d'obtenir messagesTotal/messagesUnread
+                detail = service.users().labels().get(userId='me', id=l['id']).execute()
+                enriched_labels.append(detail)
+            except HttpError as e:
+                # En cas d'erreur, logguer un avertissement et utiliser l'objet minimal
+                print_warning(f"Impossible de récupérer les détails pour {l.get('name')}: {e}")
+                enriched_labels.append(l)
+            # Petite pause pour éviter de déclencher les limites API
+            time.sleep(0.05)
+
+        print_success(f"Récupéré {len(enriched_labels)} libellés personnalisés (détails récupérés quand disponible)")
+        return enriched_labels
     except HttpError as error:
         print_error(f"Erreur lors de la récupération des libellés: {error}")
         return []
@@ -182,51 +200,46 @@ def clean_empty_labels(service, dry_run=True):
 def main():
     """Fonction principale"""
     print_header("🧹 NETTOYAGE DES LIBELLÉS VIDES GMAIL")
-    
-    # Connexion à Gmail
-    print("🔐 Connexion à Gmail...")
-    service = get_gmail_service()
-    
-    if not service:
-        return
-    
-    print_success("Connexion réussie!\n")
-    
-    # Demander confirmation
-    print(f"{Colors.WARNING}{Colors.BOLD}")
-    print("⚠️  Ce script va supprimer tous les libellés qui ne contiennent AUCUN message.")
-    print(f"{Colors.ENDC}")
-    
-    print("\nModes disponibles:")
-    print("  1. MODE TEST (dry-run) - Affiche quels libellés seraient supprimés")
-    print("  2. MODE RÉEL - Supprime réellement les libellés vides")
-    print("  3. ANNULER\n")
-    
-    choice = input("Votre choix (1/2/3): ").strip()
-    
-    if choice == '1':
-        print_info("\nMode TEST activé - Aucune suppression ne sera faite")
-        clean_empty_labels(service, dry_run=True)
+
+    # Create output directories
+    clean_dir = "Gmail_Docs/clean"
+    report_dir = "mcp-hub/agents/gmail_cleanup/output"
+    os.makedirs(clean_dir, exist_ok=True)
+    os.makedirs(report_dir, exist_ok=True)
+
+    # Create placeholder in clean_dir
+    with open(os.path.join(clean_dir, ".gitkeep"), "w") as f:
+        f.write("# This directory is the output of the gmail_cleanup step.\n")
+
+    # Redirect stdout to a report file
+    report_path = os.path.join(report_dir, "cleanup_report.md")
+    original_stdout = sys.stdout
+    with open(report_path, 'w', encoding='utf-8') as f:
+        sys.stdout = f
+
+        # Connexion à Gmail
+        print("🔐 Connexion à Gmail...")
+        service = get_gmail_service()
+        
+        if not service:
+            return
+        
+        print_success("Connexion réussie!\n")
+        
+        # Run in real mode without user interaction
+        print_warning("\nDémarrage du nettoyage RÉEL...")
+        clean_empty_labels(service, dry_run=False)
         
         print("\n" + "="*80)
-        print("Pour supprimer réellement les libellés vides, relancez avec l'option 2")
+        print("✅ Nettoyage terminé ! Rechargez Gmail (F5) pour voir les changements.")
         print("="*80)
         
-    elif choice == '2':
-        confirm = input("\n⚠️  Êtes-vous ABSOLUMENT SÛR? Tapez 'OUI' pour confirmer: ")
-        if confirm == 'OUI':
-            print_warning("\nDémarrage du nettoyage RÉEL...")
-            clean_empty_labels(service, dry_run=False)
-            
-            print("\n" + "="*80)
-            print("✅ Nettoyage terminé ! Rechargez Gmail (F5) pour voir les changements.")
-            print("="*80)
-        else:
-            print_info("Nettoyage annulé")
-    else:
-        print_info("Opération annulée")
-    
-    print(f"\n{Colors.BOLD}Merci d'avoir utilisé le script de nettoyage!{Colors.ENDC}\n")
+        print(f"\n{Colors.BOLD}Merci d'avoir utilisé le script de nettoyage!{Colors.ENDC}\n")
+
+    # Restore stdout
+    sys.stdout = original_stdout
+    print(f"Le rapport de nettoyage a été sauvegardé dans {report_path}")
 
 if __name__ == '__main__':
+    import sys
     main()

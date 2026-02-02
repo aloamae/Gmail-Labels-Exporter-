@@ -71,7 +71,6 @@ yarn-debug.log*
 yarn-error.log*
 
 # Sous-projets non essentiels
-mcp-hub/
 
 # Environment variables
 .env

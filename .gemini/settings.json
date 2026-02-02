@@ -1,0 +1,14 @@
+{
+  "mcp": {
+    "allowed": ["gmail-mcp"]
+  },
+  "mcpServers": {
+    "gmail-mcp": {
+      "command": "python",
+      "args": ["mcp-hub/server.py"],
+      "env": {
+        "OLLAMA_BASE_URL": "http://192.168.0.197:11434/v1"
+      }
+    }
+  }
+}

@@ -6,6 +6,7 @@ Analyse les 21,473 emails restants pour améliorer la classification
 
 import pickle
 import os
+from pathlib import Path
 from google.auth.transport.requests import Request
 from google.oauth2.credentials import Credentials
 from google_auth_oauthlib.flow import InstalledAppFlow
@@ -210,14 +211,56 @@ def analyze_unclassified_emails(sample_size=1000):
         'examples': unclassified_examples[:100]
     }
     
-    with open('analyse_gaps_report.json', 'w', encoding='utf-8') as f:
+    # Create output directory
+    output_dir = REPO_ROOT / "mcp-hub" / "agents" / "gap_analyzer" / "output"
+    output_dir.mkdir(parents=True, exist_ok=True)
+
+    # Save JSON report
+    json_report_path = output_dir / 'analyse_gaps_report.json'
+    with open(json_report_path, 'w', encoding='utf-8') as f:
         json.dump(report, f, indent=2, ensure_ascii=False)
     
+    # Generate gap_report.md
+    with open(output_dir / 'gap_report.md', 'w', encoding='utf-8') as f:
+        f.write("# Rapport d'analyse des Gaps\n\n")
+        f.write(f"**Statistiques globales:**\n")
+        f.write(f"  - Emails classifiés trouvés : {report['statistics']['classified']}\n")
+        f.write(f"  - Emails NON classifiés analysés : {report['statistics']['unclassified']}\n")
+        f.write(f"  - Pourcentage estimé : {report['statistics']['percentage_unclassified']:.1f}%\n\n")
+
+        f.write("## Top 30 Domaines non classifiés\n")
+        for domain, count in report['top_domains'].items():
+            f.write(f"- {count} emails | {domain}\n")
+        f.write("\n")
+
+        f.write("## Top 30 Expéditeurs non classifiés\n")
+        for sender, count in report['top_senders'].items():
+            f.write(f"- {count} emails | {sender}\n")
+        f.write("\n")
+
+        f.write("## Top 50 Mots-clés dans les sujets\n")
+        for keyword, count in report['top_keywords'].items():
+            f.write(f"- {count} x {keyword}\n")
+        f.write("\n")
+
+        f.write("## Exemples d'emails non classifiés\n")
+        for i, example in enumerate(report['examples'][:20], 1):
+            f.write(f"\n{i}. De: {example['from']}\n")
+            f.write(f"   Sujet: {example['subject']}\n")
+            f.write(f"   Domaine: {example['domain']}\n")
+
+    # Generate decisions_required.md (placeholder for now)
+    with open(output_dir / 'decisions_required.md', 'w', encoding='utf-8') as f:
+        f.write("# Décisions Requises suite à l'Analyse des Gaps\n\n")
+        f.write("Ce document contient les points de décision identifiés à partir du rapport d'analyse des gaps.\n")
+        f.write("Veuillez consulter `gap_report.md` pour les détails de l'analyse.\n")
+    
     print("\n" + "=" * 70)
-    print("💾 RAPPORT SAUVEGARDÉ")
+    print("💾 RAPPORTS SAUVEGARDÉS")
     print("=" * 70)
-    print("   📄 Fichier: analyse_gaps_report.json")
-    print("   📊 Contenu: domaines, expéditeurs, mots-clés, exemples")
+    print(f"   📄 Fichier JSON: {json_report_path}")
+    print(f"   📄 Fichier Markdown: {output_dir / 'gap_report.md'}")
+    print(f"   📄 Fichier Décisions: {output_dir / 'decisions_required.md'}")
     print("\n✅ ANALYSE TERMINÉE!\n")
     
     return report
@@ -225,24 +268,13 @@ def analyze_unclassified_emails(sample_size=1000):
 if __name__ == "__main__":
     import sys
     
+    # Define REPO_ROOT for use in this script as well
+    REPO_ROOT = Path(__file__).resolve().parents[1].parents[0]
+
     print("\n🎯 ANALYSE DES GAPS - EMAILS NON CLASSIFIÉS\n")
-    print("Options:")
-    print("   1. Analyse rapide (1000 emails non classifiés)")
-    print("   2. Analyse complète (5000 emails non classifiés)")
-    print("   3. Analyse exhaustive (tous disponibles)\n")
     
-    choice = input("Votre choix (1, 2 ou 3) : ")
-    
-    if choice == "1":
-        sample_size = 1000
-    elif choice == "2":
-        sample_size = 5000
-    elif choice == "3":
-        sample_size = 21473  # Tous les non classifiés
-    else:
-        print("❌ Choix invalide")
-        input("\nAppuyez sur Entrée pour quitter...")
-        sys.exit(1)
+    # Default sample size to 1000, no user interaction
+    sample_size = 1000
     
     try:
         analyze_unclassified_emails(sample_size=sample_size)
@@ -252,5 +284,4 @@ if __name__ == "__main__":
         print(f"\n❌ Erreur : {e}")
         import traceback
         traceback.print_exc()
-    
-    input("\nAppuyez sur Entrée pour quitter...")
+

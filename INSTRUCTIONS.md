@@ -9,7 +9,8 @@ Guide complet pour installer et utiliser Gmail Labels Exporter & Claude Toolkit
 3. [Configuration Google Cloud](#configuration-google-cloud)
 4. [Première utilisation](#première-utilisation)
 5. [Utilisation avancée](#utilisation-avancée)
-6. [Dépannage](#dépannage)
+6. [Pipeline d'automatisation](#pipeline-dautomatisation)
+7. [Dépannage](#dépannage)
 
 ---
 
@@ -182,6 +183,14 @@ Ces fichiers sont créés dans:
 
 ## Utilisation avancée
 
+### Pipeline d'Automatisation
+
+Le projet inclut un pipeline automatisé. Voir [Pipeline d'automatisation](#pipeline-dautomatisation) pour plus de détails.
+
+### Pipeline d'Automatisation
+
+Le projet inclut un pipeline automatisé. Voir [Pipeline d'automatisation](#pipeline-dautomatisation) pour plus de détails.
+
 ### Utiliser le module claude_helper
 
 ```python
@@ -214,6 +223,76 @@ Démontre l'intégration avec Claude:
 ```bash
 python Scripts/example_claude_integration.py
 ```
+
+
+## Pipeline d'Automatisation
+
+### Vue d'ensemble
+
+Le projet inclut un pipeline automatisé orchestré via `mcp-hub/agent.yaml` qui exécute 6 étapes pour analyser et organiser vos libellés Gmail.
+
+### Étapes du pipeline
+
+1. **gap_analyzer** - Analyse les gaps dans les libellés Gmail
+2. **migration_decider** - Décide des stratégies de migration  
+3. **gmail_migration** - Migre les données Gmail vers une structure locale
+4. **gmail_cleanup** - Nettoie les libellés vides ou obsolètes
+5. **prompt_extractor** - Extrait les prompts réutilisables
+6. **prompt_librarian** - Catalogue les prompts dans une bibliothèque
+
+### Exécuter le pipeline
+
+```bash
+# Avec Claude Code CLI et le skill personnalisé
+claude /pipeline
+
+# Ou manuellement, étape par étape
+python Agents/ANALYSE-DES-GAPS/analyse_gaps.py
+python Gmail_Docs/Nettoyage/nettoyage_labels_vides.py
+```
+
+### Documentation complète
+
+Consultez **[docs/README.md](docs/README.md)** pour:
+- 📋 Chronologie détaillée de l'exécution
+- ❌ Problèmes rencontrés et ✅ solutions  
+- 📈 Statistiques d'exécution par étape
+- 🛠️ Architecture complète du pipeline
+
+
+## Pipeline d'Automatisation
+
+### Vue d'ensemble
+
+Le projet inclut un pipeline automatisé orchestré via `mcp-hub/agent.yaml` qui exécute 6 étapes pour analyser et organiser vos libellés Gmail.
+
+### Étapes du pipeline
+
+1. **gap_analyzer** - Analyse les gaps dans les libellés Gmail
+2. **migration_decider** - Décide des stratégies de migration  
+3. **gmail_migration** - Migre les données Gmail vers une structure locale
+4. **gmail_cleanup** - Nettoie les libellés vides ou obsolètes
+5. **prompt_extractor** - Extrait les prompts réutilisables
+6. **prompt_librarian** - Catalogue les prompts dans une bibliothèque
+
+### Exécuter le pipeline
+
+```bash
+# Avec Claude Code CLI et le skill personnalisé
+claude /pipeline
+
+# Ou manuellement, étape par étape
+python Agents/ANALYSE-DES-GAPS/analyse_gaps.py
+python Gmail_Docs/Nettoyage/nettoyage_labels_vides.py
+```
+
+### Documentation complète
+
+Consultez **[docs/README.md](docs/README.md)** pour:
+- Chronologie détaillée de l'exécution
+- Problèmes rencontrés et solutions  
+- Statistiques d'exécution par étape
+- Architecture complète du pipeline
 
 ---
 

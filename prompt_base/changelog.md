@@ -1,0 +1,1 @@
+# Changelog for the prompt base.
